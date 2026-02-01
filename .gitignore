@@ -4,13 +4,14 @@ target/
 !**/src/test/**/target/
 
 ### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
+.idea/
 *.iws
 *.iml
 *.ipr
+
+### Logs / Crash files ###
+*.log
+hs_err_pid*
 
 ### Eclipse ###
 .apt_generated
@@ -36,3 +37,4 @@ build/
 
 ### Mac OS ###
 .DS_Store
+Thumbs.db
