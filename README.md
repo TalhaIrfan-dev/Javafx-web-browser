@@ -115,15 +115,13 @@ The JavaFX Web Browser provides a rich set of features that closely resemble the
 The repository is organized in a clean and professional manner to clearly separate source code, database files, and documentation.
 
 ```text
-📦 DSA-JavaFX-Web-Browser
-├── 📁 src         # Java source code
-├── 📁 docs        # video, PPT 
-├── 📁 database    # SQL dump files
-├── 📄 .gitignore
-├── 📄 README.md
-├── 📄 pom.xml # Maven configuration
-└── 📄 Project Description.pdf
-
+    📦 Javafx-web-browser
+    ├── 📁 src         # Java source code
+    ├── 📁 docs        # video, PPT 
+    ├── 📁 database    # SQL dump files
+    ├── 📄 .gitignore
+    ├── 📄 README.md
+    └── 📄 pom.xml # Maven configuration
 ```
 ---
 
@@ -161,9 +159,9 @@ Open the following file in the project:
     Update the database credentials according to your local setup:
 
     ```java
-    String url = "jdbc:mysql://localhost:3306/WebBrowserDB";
-    String user = "root";
-    String password = "your_password";
+        String url = "jdbc:mysql://localhost:3306/WebBrowserDB";
+        String user = "root";
+        String password = "your_password";
     ```
 - Save the file after editing.
 
@@ -189,7 +187,7 @@ Make sure the following are installed:
 1. Clone the repository
 
 ```bash
-    git clone https://github.com/yourusername/DSA-JavaFX-Web-Browser.git
+    git clone https://github.com/TalhaIrfan-dev/Javafx-web-browser.git
 ```
 2. Open the project in **IntelliJ IDEA**
 
