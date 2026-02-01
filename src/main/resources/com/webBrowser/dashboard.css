@@ -1,0 +1,457 @@
+/* Root and Global Styles with Beautiful Gradient */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: linear-gradient(to bottom, #667eea, #764ba2);
+}
+
+/* Homepage Styling with Glass Morphism Effect */
+.homepage-container {
+    -fx-background-color: linear-gradient(to bottom right, #ffffff, #f8f9fa, #e8f0fe);
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-width: 1px;
+    -fx-padding: 40px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 20, 0.5, 0, 5);
+    -fx-background-insets: 10px;
+}
+
+/* Tab Pane Styling with Glass Effect */
+.tab-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.tab-pane .tab-header-area {
+    -fx-background-color: transparent;
+    -fx-padding: 8px 0px 0px 15px;
+}
+
+.tab-pane .tab-header-background {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-background-radius: 15px 15px 0 0;
+    -fx-border-color: rgba(218, 220, 224, 0.5);
+    -fx-border-width: 0 0 1px 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 10, 0.3, 0, 3);
+}
+
+.tab {
+    -fx-background-color: linear-gradient(to bottom, rgba(241, 243, 244, 0.8), rgba(232, 234, 237, 0.6));
+    -fx-background-radius: 12px 12px 0 0;
+    -fx-border-radius: 12px 12px 0 0;
+    -fx-padding: 10px 18px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 3, 0.3, 0, 1);
+}
+
+.tab:selected {
+    -fx-background-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.95), rgba(248, 249, 250, 0.9));
+    -fx-border-color: rgba(26, 115, 232, 0.3) rgba(26, 115, 232, 0.3) transparent rgba(26, 115, 232, 0.3);
+    -fx-border-width: 1px 1px 0 1px;
+    -fx-effect: dropshadow(gaussian, rgba(26, 115, 232, 0.2), 8, 0.5, 0, 2);
+}
+
+/* Navigation Bar Styling with Premium Gradient */
+.nav-bar {
+    -fx-background-color: linear-gradient(to right, #667eea, #764ba2, #667eea);
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 15px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.4), 15, 0.5, 0, 5);
+}
+
+/* Premium Button Styling */
+.nav-button {
+    -fx-background-color: linear-gradient(to bottom, #667eea, #764ba2);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 16px;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 8, 0.5, 0, 3);
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 1px;
+}
+
+.nav-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #764ba2, #667eea);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.5), 12, 0.5, 0, 5);
+}
+
+.nav-button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #5a3d8a, #556cd6);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.2), 4, 0.5, 0, 1);
+}
+
+/* Special Buttons with Unique Gradients */
+.user-button {
+    -fx-background-color: linear-gradient(to bottom, #4CAF50, #45a049);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 16px;
+    -fx-effect: dropshadow(gaussian, rgba(76, 175, 80, 0.3), 8, 0.5, 0, 3);
+}
+
+.bookmark-button {
+    -fx-background-color: linear-gradient(to bottom, #ffb347, #ffcc33);
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(255, 179, 71, 0.3), 8, 0.5, 0, 3);
+}
+
+.history-button {
+    -fx-background-color: linear-gradient(to bottom, #34a853, #2e8b47);
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(52, 168, 83, 0.3), 8, 0.5, 0, 3);
+}
+
+/* Premium Search Box Styling */
+.search-box {
+    -fx-padding: 25px 0px;
+    -fx-background-color: transparent;
+}
+
+.search-field {
+    -fx-background-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.95), rgba(248, 249, 250, 0.9));
+    -fx-border-color: #667eea;
+    -fx-border-width: 2px;
+    -fx-border-radius: 30px;
+    -fx-background-radius: 30px;
+    -fx-font-size: 16px;
+    -fx-padding: 15px 25px;
+    -fx-pref-height: 50px;
+    -fx-pref-width: 550px;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.2), 15, 0.5, 0, 5);
+}
+
+.search-field:focused {
+    -fx-border-color: #ff6b6b;
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.3), 20, 0.5, 0, 8);
+}
+
+.search-button {
+    -fx-background-color: linear-gradient(to bottom, #ff6b6b, #ffa726);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 30px;
+    -fx-pref-height: 50px;
+    -fx-pref-width: 150px;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.3), 10, 0.5, 0, 3);
+}
+
+.search-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #ffa726, #ff6b6b);
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.4), 15, 0.5, 0, 5);
+}
+
+/* Beautiful Site Cards Styling */
+.site-card {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #f8f9fa);
+    -fx-background-radius: 16px;
+    -fx-border-color: rgba(232, 240, 254, 0.8);
+    -fx-border-radius: 16px;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(three-pass-box, rgba(102, 126, 234, 0.15), 15, 0, 0, 5);
+    -fx-padding: 20px;
+    -fx-alignment: center;
+    -fx-pref-width: 160px;
+    -fx-pref-height: 130px;
+    -fx-cursor: hand;
+}
+
+.site-card:hover {
+    -fx-background-color: linear-gradient(to bottom, #e8f0fe, #d2e3fc);
+    -fx-border-color: #667eea;
+    -fx-effect: dropshadow(three-pass-box, rgba(102, 126, 234, 0.3), 20, 0, 0, 8);
+}
+
+.site-icon {
+    -fx-background-color: linear-gradient(to bottom, #667eea, #764ba2);
+    -fx-background-radius: 50%;
+    -fx-padding: 12px;
+    -fx-min-width: 35px;
+    -fx-min-height: 35px;
+    -fx-alignment: center;
+    -fx-font-weight: bold;
+    -fx-font-size: 22px;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 5, 0.5, 0, 2);
+}
+
+.site-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #3c4043;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+    -fx-max-width: 130px;
+    -fx-font-weight: 600;
+}
+
+/* Premium Main Title - Using solid color since gradient text isn't supported */
+.main-title {
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #667eea;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 10, 0.5, 0, 3);
+    -fx-padding: 0 0 10px 0;
+}
+
+/* Beautiful Section Title */
+.section-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5f6368;
+    -fx-padding: 25px 0 15px 0;
+    -fx-background-color: linear-gradient(to right, transparent, rgba(102, 126, 234, 0.1), rgba(102, 126, 234, 0.2), rgba(102, 126, 234, 0.1), transparent);
+    -fx-background-radius: 8px;
+    -fx-alignment: center;
+}
+
+/* Glass Morphism Side Panels */
+.side-panel {
+    -fx-background-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.9), rgba(248, 249, 250, 0.85));
+    -fx-background-radius: 0 20px 20px 0;
+    -fx-border-color: rgba(218, 220, 224, 0.3);
+    -fx-border-width: 0 1px 0 0;
+    -fx-pref-width: 320px;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0.3, 0, 0);
+}
+
+.panel-header {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #667eea;
+    -fx-padding: 0 0 15px 0;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.2), 3, 0.5, 0, 1);
+}
+
+/* Premium List Views */
+.list-view {
+    -fx-background-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.95), rgba(248, 249, 250, 0.9));
+    -fx-border-color: rgba(224, 224, 224, 0.5);
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-pref-height: 400px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0.5, 0, 2);
+}
+
+.list-cell {
+    -fx-padding: 10px;
+    -fx-border-color: rgba(224, 224, 224, 0.3);
+    -fx-border-width: 0 0 1px 0;
+    -fx-background-color: transparent;
+    -fx-background-radius: 8px;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.1);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.1), 5, 0.5, 0, 1);
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: rgba(102, 126, 234, 0.2);
+    -fx-border-color: #667eea;
+}
+
+/* Premium Dialog Panes */
+.dialog-pane {
+    -fx-background-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.95), rgba(248, 249, 250, 0.9));
+    -fx-border-color: rgba(218, 220, 224, 0.5);
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 25, 0.5, 0, 8);
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: linear-gradient(to bottom, #667eea, #764ba2);
+    -fx-text-fill: white;
+    -fx-background-radius: 20px 20px 0 0;
+    -fx-padding: 20px;
+}
+
+/* Beautiful Context Menu */
+.context-menu {
+    -fx-background-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.95), rgba(248, 249, 250, 0.9));
+    -fx-border-color: rgba(218, 220, 224, 0.5);
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(three-pass-box, rgba(102, 126, 234, 0.2), 15, 0, 0, 5);
+    -fx-background-insets: 0;
+}
+
+.menu-item {
+    -fx-padding: 10px 15px;
+    -fx-background-color: transparent;
+    -fx-background-radius: 8px;
+}
+
+.menu-item:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.15);
+}
+
+/* Enhanced Scroll Bars */
+.scroll-bar:horizontal, .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:horizontal .track, .scroll-bar:vertical .track {
+    -fx-background-color: rgba(241, 243, 244, 0.5);
+    -fx-border-color: transparent;
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar:horizontal .thumb, .scroll-bar:vertical .thumb {
+    -fx-background-color: linear-gradient(to bottom, #667eea, #764ba2);
+    -fx-background-radius: 4px;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 3, 0.5, 0, 1);
+}
+
+.scroll-bar:horizontal .thumb:hover, .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: linear-gradient(to bottom, #764ba2, #667eea);
+}
+
+/* Premium Utility Classes */
+.glass-effect {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 15px;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0.5, 0, 3);
+}
+
+.premium-gradient-bg {
+    -fx-background-color: linear-gradient(to bottom, #667eea, #764ba2);
+}
+
+.warm-gradient-bg {
+    -fx-background-color: linear-gradient(to bottom, #ff6b6b, #ffa726);
+}
+
+.cool-gradient-bg {
+    -fx-background-color: linear-gradient(to bottom, #4facfe, #00f2fe);
+}
+
+/* Popular Sites Grid Enhancement */
+.popular-sites-grid {
+    -fx-hgap: 20px;
+    -fx-vgap: 20px;
+    -fx-padding: 25px;
+    -fx-alignment: center;
+    -fx-background-color: transparent;
+}
+
+/* WebView Container with Glass Effect */
+.web-view-container {
+    -fx-background-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.95), rgba(248, 249, 250, 0.9));
+    -fx-background-radius: 0 0 20px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0.5, 0, 2);
+}
+
+/* Floating Action Button Style */
+.fab-button {
+    -fx-background-color: linear-gradient(to bottom, #ff6b6b, #ffa726);
+    -fx-background-radius: 50%;
+    -fx-min-width: 60px;
+    -fx-min-height: 60px;
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.4), 15, 0.5, 0, 5);
+    -fx-cursor: hand;
+}
+
+.fab-button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.6), 20, 0.5, 0, 8);
+}
+
+/* Add these to the end of your existing dashboard.css */
+
+/* Enhanced Side Panel Styles */
+.search-field-small {
+    -fx-background-color: #f8f9fa;
+    -fx-border-color: #dadce0;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-font-size: 12px;
+    -fx-padding: 5px 10px;
+    -fx-pref-height: 25px;
+}
+
+.nav-button-small {
+    -fx-background-color: linear-gradient(to bottom, #667eea, #764ba2);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 15px;
+    -fx-padding: 3px 8px;
+    -fx-font-size: 11px;
+    -fx-cursor: hand;
+}
+
+.nav-button-small:hover {
+    -fx-background-color: linear-gradient(to bottom, #764ba2, #667eea);
+}
+
+.delete-button-small {
+    -fx-background-color: #ea4335;
+    -fx-text-fill: white;
+    -fx-background-radius: 10px;
+    -fx-padding: 2px;
+    -fx-font-size: 10px;
+    -fx-cursor: hand;
+}
+
+.delete-button-small:hover {
+    -fx-background-color: #d33426;
+}
+
+/* Search and Sort Headers */
+.search-header, .sort-header {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #667eea;
+    -fx-padding: 5px 0px;
+    -fx-border-color: #e8f0fe;
+    -fx-border-width: 0px 0px 1px 0px;
+}
+
+.sort-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5f6368;
+}
+
+.no-results-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #9aa0a6;
+    -fx-font-style: italic;
+    -fx-padding: 10px;
+    -fx-alignment: center;
+}
+
+/* Favicon Styles */
+.favicon {
+    -fx-background-color: linear-gradient(to bottom, #667eea, #764ba2);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 10px;
+    -fx-background-radius: 50%;
+    -fx-alignment: center;
+    -fx-padding: 0px;
+}
+
+/* Enhanced List Items */
+.bookmark-item, .history-item {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-padding: 8px;
+    -fx-border-color: #e8f0fe;
+    -fx-border-width: 1px;
+}
+
+.bookmark-item:hover, .history-item:hover {
+    -fx-background-color: #e8f0fe;
+    -fx-border-color: #667eea;
+}
